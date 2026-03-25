@@ -1,2 +1,7 @@
-# Python-programming-
-Python using list
+fruits = ["apple", "banana", "cherry"]
+
+fruits.append("orange")
+
+fruits.remove("banana")
+
+print("Updated list:", fruits)
